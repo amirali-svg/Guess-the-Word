@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa-IR" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سبزلرن - بازی حدس کلمه</title>
+    <link rel="stylesheet" href="./public/css/styles.css" />
+    <!-- Fontawesome 6.0.0 -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="game-card">
+      <header>
+        <p class="game-card-title">بازی حدس کلمه</p>
+      </header>
+      <main>
+        <div class="inputs" dir="ltr"></div>
+        <div class="hint">
+          <p class="hint-text">
+            راهنمایی:
+            <span class="hint-word"> یک آکادمی آموزشی برنامه نویسی</span>
+          </p>
+          <p class="hint-text">
+            کلمه وارد شده: <span class="hint-word user-writted"></span>
+          </p>
+          <p class="hint-text">
+            تعداد حدس باقی مانده: <span class="hint-word guess-count">3</span>
+          </p>
+        </div>
+        <div class="hint-text">
+          <p class="hint-text">
+            امتیاز: <span class="hint-word score">0</span>
+          </p>
+        </div>
+        <div class="warning">
+          <i class="fas fa-exclamation-circle"></i>
+          <span> جواب هارا به زبان انگلیسی وارد کنید </span>
+        </div>
+      </main>
+      <footer>
+        <button class="continue">
+          ادامه
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <!-- Reset button -->
+        <button class="reset">
+          <i class="fas fa-sync-alt"></i>
+          تلاش مجدد
+        </button>
+      </footer>
+    </div>
+    <!-- Toast -->
+    <div class="toast hidden">
+      <div class="toast-content">
+        <div class="toast-icon"></div>
+        <p class="toast-message"></p>
+      </div>
+
+      <div class="process-bar">
+        <div class="process"></div>
+      </div>
+    </div>
+
+    <div class="modal-screen hidden">
+      <div class="modal-card">
+        <div class="modal-icon">
+          <!-- Danger icon -->
+        </div>
+        <div class="modal-body">
+          <p class="modal-content">شما بیش از حد مجاز تلاش کردید !</p>
+        </div>
+        <div class="modal-footer">
+          <button id="cancel" class="">انصراف</button>
+          <button id="try-again">تلاش مجدد</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/index.js"></script>
+  </body>
+</html>
